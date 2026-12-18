@@ -1,0 +1,10 @@
+2026-12-18T03:20:58.159025+00:00
+GET https://census-fastapi-76b1.onrender.com/ 200 {'message': 'Welcome to the Census classification exercise.'}
+
+$ python query.py https://census-fastapi-76b1.onrender.com --row 68
+HTTP 200
+Prediction >50K
+
+$ python query.py https://census-fastapi-76b1.onrender.com --row 398
+HTTP 200
+Prediction <=50K
